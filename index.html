@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+<link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        form {
+            margin: 30px auto;
+            padding: 20px;
+            width: 40%;
+            background-color: rgb(9, 116, 83);
+            color: white;
+            border: 2px solid rgb(133, 22, 245);
+            border-radius: 12px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+        }
+        h1 {
+            text-decoration: underline;
+            color: rgb(172, 13, 252);
+            text-align: center;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+<h1>STUDENTS REGISTRATION FORM</h1>
+
+<form action="Thankyou.html">
+
+<table>
+
+<tr>
+    <td>FIRST NAME</td>
+    <td>
+        <input type="text" name="firstname" maxlength="30" placeholder="Enter First Name" required>
+        (max 30 characters)
+    </td>
+</tr>
+
+<tr>
+    <td>LAST NAME</td>
+    <td>
+        <input type="text" name="lastname" maxlength="30" placeholder="Enter Last Name" required>
+        (max 30 characters)
+    </td>
+</tr>
+
+<tr>
+    <td>DATE OF BIRTH</td>
+    <td>
+        <select name="day">
+            <option>Day</option>
+            <option>1</option><option>2</option><option>3</option>
+            <option>4</option><option>5</option><option>6</option>
+            <option>7</option><option>8</option><option>9</option>
+            <option>10</option><option>11</option><option>12</option>
+            <option>13</option><option>14</option><option>15</option>
+            <option>16</option><option>17</option><option>18</option>
+            <option>19</option><option>20</option><option>21</option>
+            <option>22</option><option>23</option><option>24</option>
+            <option>25</option><option>26</option><option>27</option>
+            <option>28</option><option>29</option><option>30</option>
+            <option>31</option>
+        </select>
+
+        <select name="month">
+            <option>Month</option>
+            <option>January</option><option>February</option>
+            <option>March</option><option>April</option>
+            <option>May</option><option>June</option>
+            <option>July</option><option>August</option>
+            <option>September</option><option>October</option>
+            <option>November</option><option>December</option>
+        </select>
+
+        <select name="year">
+            <option>Year</option>
+            <option>2000</option><option>2001</option>
+            <option>2002</option><option>2003</option>
+            <option>2004</option><option>2005</option>
+            <option>2006</option><option>2007</option>
+            <option>2008</option><option>2009</option>
+            <option>2010</option><option>2011</option>
+            <option>2012</option><option>2013</option>
+            <option>2014</option><option>2015</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>EMAIL ID</td>
+    <td>
+        <input type="email" name="email" placeholder="Enter Email" required>
+    </td>
+</tr>
+
+<tr>
+    <td>MOBILE NO</td>
+    <td>
+        <input type="text" name="mobile" maxlength="10" placeholder="Enter Mobile Number" required>
+    </td>
+</tr>
+
+<tr>
+    <td>GENDER</td>
+    <td>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+    </td>
+</tr>
+
+<tr>
+    <td>ADDRESS</td>
+    <td>
+        <textarea rows="4" cols="30" placeholder="Enter Address"></textarea>
+    </td>
+</tr>
+
+<tr>
+    <td>CITY</td>
+    <td>
+        <input type="text" name="city" maxlength="30" placeholder="Enter City">
+    </td>
+</tr>
+
+<tr>
+    <td>PIN CODE</td>
+    <td>
+        <input type="text" name="pincode" maxlength="6" placeholder="Enter Pincode">
+    </td>
+</tr>
+
+<tr>
+    <td>STATE</td>
+    <td>
+        <input type="text" name="state" maxlength="30" placeholder="Enter State">
+    </td>
+</tr>
+
+<tr>
+    <td>COUNTRY</td>
+    <td>
+        <input type="text" name="country" placeholder="Enter Country">
+    </td>
+</tr>
+
+<tr>
+    <td>COURSES APPLIED FOR</td>
+    <td>
+        <input type="radio" name="course" value="BCA"> BCA
+        <input type="radio" name="course" value="BCom"> B.Com
+        <input type="radio" name="course" value="BSc"> B.Sc
+        <input type="radio" name="course" value="BA"> B.A
+    </td>
+</tr>
+
+</table>
+
+<center>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+</center>
+
+</form>
+
+</body>
+</html>
